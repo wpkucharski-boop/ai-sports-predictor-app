@@ -1,7 +1,7 @@
 {
   "sport": "football",
   "competition": "Multiple Leagues",
-  "updated_at": "2026-12-02T09:52:19.169019+00:00",
+  "updated_at": "2026-12-03T10:02:16.998632+00:00",
   "model": "Poisson - ostatnie 5 meczow",
   "leagues": {
     "PL": "Premier League",
@@ -18,246 +18,6 @@
     "EC": "European Championship"
   },
   "predictions": [
-    {
-      "date": "2026-12-02T18:00:00Z",
-      "home_team": "Real Sociedad de Fútbol",
-      "away_team": "Real Madrid CF",
-      "competition": "La Liga",
-      "competition_code": "PD",
-      "probabilities": {
-        "home": 21.2,
-        "draw": 20.8,
-        "away": 58.0
-      }
-    },
-    {
-      "date": "2026-12-02T19:30:00Z",
-      "home_team": "Liverpool FC",
-      "away_team": "Sunderland AFC",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "probabilities": {
-        "home": 62.1,
-        "draw": 25.8,
-        "away": 12.2
-      }
-    },
-    {
-      "date": "2026-12-02T19:30:00Z",
-      "home_team": "Hull City AFC",
-      "away_team": "Nottingham Forest FC",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "probabilities": {
-        "home": 44.4,
-        "draw": 24.5,
-        "away": 31.1
-      }
-    },
-    {
-      "date": "2026-12-02T19:30:00Z",
-      "home_team": "Chelsea FC",
-      "away_team": "Crystal Palace FC",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "probabilities": {
-        "home": 44.9,
-        "draw": 22.8,
-        "away": 32.3
-      }
-    },
-    {
-      "date": "2026-12-02T19:30:00Z",
-      "home_team": "Manchester City FC",
-      "away_team": "Leeds United FC",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "probabilities": {
-        "home": 17.4,
-        "draw": 23.8,
-        "away": 58.8
-      }
-    },
-    {
-      "date": "2026-12-02T20:15:00Z",
-      "home_team": "Aston Villa FC",
-      "away_team": "Everton FC",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "probabilities": {
-        "home": 46.9,
-        "draw": 23.8,
-        "away": 29.4
-      }
-    },
-    {
-      "date": "2026-12-02T20:15:00Z",
-      "home_team": "Brentford FC",
-      "away_team": "Arsenal FC",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "probabilities": {
-        "home": 46.4,
-        "draw": 25.8,
-        "away": 27.8
-      }
-    },
-    {
-      "date": "2026-12-02T20:15:00Z",
-      "home_team": "Newcastle United FC",
-      "away_team": "Manchester United FC",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "probabilities": {
-        "home": 71.1,
-        "draw": 17.5,
-        "away": 11.4
-      }
-    },
-    {
-      "date": "2026-12-02T20:15:00Z",
-      "home_team": "AFC Bournemouth",
-      "away_team": "Brighton & Hove Albion FC",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "probabilities": {
-        "home": 64.6,
-        "draw": 24.2,
-        "away": 11.3
-      }
-    },
-    {
-      "date": "2026-12-02T20:30:00Z",
-      "home_team": "FC Barcelona",
-      "away_team": "Club Atlético de Madrid",
-      "competition": "La Liga",
-      "competition_code": "PD",
-      "probabilities": {
-        "home": 47.4,
-        "draw": 20.9,
-        "away": 31.7
-      }
-    },
-    {
-      "date": "2026-12-03T00:30:00Z",
-      "home_team": "CA Paranaense",
-      "away_team": "São Paulo FC",
-      "competition": "Brazilian Serie A",
-      "competition_code": "BSA",
-      "probabilities": {
-        "home": 25.4,
-        "draw": 23.1,
-        "away": 51.4
-      }
-    },
-    {
-      "date": "2026-12-03T00:30:00Z",
-      "home_team": "EC Bahia",
-      "away_team": "CA Mineiro",
-      "competition": "Brazilian Serie A",
-      "competition_code": "BSA",
-      "probabilities": {
-        "home": 45.4,
-        "draw": 30.0,
-        "away": 24.6
-      }
-    },
-    {
-      "date": "2026-12-03T00:30:00Z",
-      "home_team": "RB Bragantino",
-      "away_team": "Fluminense FC",
-      "competition": "Brazilian Serie A",
-      "competition_code": "BSA",
-      "probabilities": {
-        "home": 29.5,
-        "draw": 30.6,
-        "away": 39.9
-      }
-    },
-    {
-      "date": "2026-12-03T00:30:00Z",
-      "home_team": "Cruzeiro EC",
-      "away_team": "SC Internacional",
-      "competition": "Brazilian Serie A",
-      "competition_code": "BSA",
-      "probabilities": {
-        "home": 56.1,
-        "draw": 23.1,
-        "away": 20.8
-      }
-    },
-    {
-      "date": "2026-12-03T00:30:00Z",
-      "home_team": "CR Flamengo",
-      "away_team": "Chapecoense AF",
-      "competition": "Brazilian Serie A",
-      "competition_code": "BSA",
-      "probabilities": {
-        "home": 58.2,
-        "draw": 21.4,
-        "away": 20.4
-      }
-    },
-    {
-      "date": "2026-12-03T00:30:00Z",
-      "home_team": "Grêmio FBPA",
-      "away_team": "Mirassol FC",
-      "competition": "Brazilian Serie A",
-      "competition_code": "BSA",
-      "probabilities": {
-        "home": 32.5,
-        "draw": 29.9,
-        "away": 37.6
-      }
-    },
-    {
-      "date": "2026-12-03T00:30:00Z",
-      "home_team": "SE Palmeiras",
-      "away_team": "Coritiba FBC",
-      "competition": "Brazilian Serie A",
-      "competition_code": "BSA",
-      "probabilities": {
-        "home": 36.2,
-        "draw": 27.7,
-        "away": 36.2
-      }
-    },
-    {
-      "date": "2026-12-03T00:30:00Z",
-      "home_team": "Clube do Remo",
-      "away_team": "SC Corinthians Paulista",
-      "competition": "Brazilian Serie A",
-      "competition_code": "BSA",
-      "probabilities": {
-        "home": 14.0,
-        "draw": 17.6,
-        "away": 68.3
-      }
-    },
-    {
-      "date": "2026-12-03T00:30:00Z",
-      "home_team": "Santos FC",
-      "away_team": "Botafogo FR",
-      "competition": "Brazilian Serie A",
-      "competition_code": "BSA",
-      "probabilities": {
-        "home": 46.1,
-        "draw": 27.0,
-        "away": 26.9
-      }
-    },
-    {
-      "date": "2026-12-03T00:30:00Z",
-      "home_team": "CR Vasco da Gama",
-      "away_team": "EC Vitória",
-      "competition": "Brazilian Serie A",
-      "competition_code": "BSA",
-      "probabilities": {
-        "home": 55.9,
-        "draw": 21.6,
-        "away": 22.5
-      }
-    },
     {
       "date": "2026-12-03T20:00:00Z",
       "home_team": "Tottenham Hotspur FC",
@@ -316,6 +76,13 @@
         "home": 19.5,
         "draw": 22.1,
         "away": 58.4
+      },
+      "odds": {
+        "bookmaker": "Pinnacle",
+        "updated_at": "2026-12-03T09:58:46Z",
+        "home": 6.03,
+        "draw": 5.06,
+        "away": 1.49
       }
     },
     {
@@ -361,9 +128,9 @@
       "competition": "Premier League",
       "competition_code": "PL",
       "probabilities": {
-        "home": 14.1,
-        "draw": 20.5,
-        "away": 65.4
+        "home": 21.7,
+        "draw": 22.3,
+        "away": 56.0
       }
     },
     {
@@ -496,13 +263,6 @@
         "home": 34.1,
         "draw": 23.3,
         "away": 42.6
-      },
-      "odds": {
-        "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-02T09:49:02Z",
-        "home": 2.06,
-        "draw": 4.04,
-        "away": 3.36
       }
     },
     {
@@ -512,9 +272,9 @@
       "competition": "Premier League",
       "competition_code": "PL",
       "probabilities": {
-        "home": 17.3,
-        "draw": 17.3,
-        "away": 65.3
+        "home": 20.2,
+        "draw": 18.3,
+        "away": 61.5
       }
     },
     {
@@ -524,9 +284,9 @@
       "competition": "Premier League",
       "competition_code": "PL",
       "probabilities": {
-        "home": 61.1,
-        "draw": 22.6,
-        "away": 16.2
+        "home": 56.1,
+        "draw": 23.1,
+        "away": 20.8
       }
     },
     {
@@ -536,9 +296,9 @@
       "competition": "Premier League",
       "competition_code": "PL",
       "probabilities": {
-        "home": 53.8,
-        "draw": 24.0,
-        "away": 22.2
+        "home": 46.1,
+        "draw": 27.0,
+        "away": 26.9
       }
     },
     {
@@ -548,9 +308,9 @@
       "competition": "Premier League",
       "competition_code": "PL",
       "probabilities": {
-        "home": 57.8,
-        "draw": 20.2,
-        "away": 22.0
+        "home": 55.7,
+        "draw": 20.3,
+        "away": 24.0
       }
     },
     {
@@ -692,9 +452,9 @@
       "competition": "Premier League",
       "competition_code": "PL",
       "probabilities": {
-        "home": 38.3,
-        "draw": 28.3,
-        "away": 33.4
+        "home": 32.5,
+        "draw": 29.9,
+        "away": 37.6
       }
     },
     {
@@ -704,9 +464,9 @@
       "competition": "La Liga",
       "competition_code": "PD",
       "probabilities": {
-        "home": 47.0,
-        "draw": 22.9,
-        "away": 30.0
+        "home": 58.0,
+        "draw": 20.8,
+        "away": 21.2
       }
     },
     {
@@ -815,6 +575,13 @@
         "home": 49.0,
         "draw": 24.9,
         "away": 26.2
+      },
+      "odds": {
+        "bookmaker": "Pinnacle",
+        "updated_at": "2026-12-03T09:58:46Z",
+        "home": 1.49,
+        "draw": 4.75,
+        "away": 6.51
       }
     },
     {
@@ -824,9 +591,9 @@
       "competition": "Premier League",
       "competition_code": "PL",
       "probabilities": {
-        "home": 65.4,
-        "draw": 20.5,
-        "away": 14.1
+        "home": 58.6,
+        "draw": 22.9,
+        "away": 18.5
       }
     },
     {
@@ -836,9 +603,9 @@
       "competition": "La Liga",
       "competition_code": "PD",
       "probabilities": {
-        "home": 70.6,
-        "draw": 17.1,
-        "away": 12.3
+        "home": 74.4,
+        "draw": 15.7,
+        "away": 9.9
       }
     },
     {
@@ -911,13 +678,6 @@
         "home": 33.4,
         "draw": 28.3,
         "away": 38.3
-      },
-      "odds": {
-        "bookmaker": "1xBet",
-        "updated_at": "2026-12-02T09:48:18Z",
-        "home": 2.16,
-        "draw": 3.63,
-        "away": 3.62
       }
     },
     {
@@ -930,6 +690,13 @@
         "home": 55.6,
         "draw": 19.8,
         "away": 24.6
+      },
+      "odds": {
+        "bookmaker": "Marathon Bet",
+        "updated_at": "2026-12-03T09:58:06Z",
+        "home": 1.29,
+        "draw": 5.7,
+        "away": 8.0
       }
     },
     {
@@ -951,9 +718,9 @@
       "competition": "Premier League",
       "competition_code": "PL",
       "probabilities": {
-        "home": 47.6,
-        "draw": 32.5,
-        "away": 20.0
+        "home": 48.3,
+        "draw": 28.7,
+        "away": 23.0
       }
     },
     {
@@ -963,9 +730,9 @@
       "competition": "Premier League",
       "competition_code": "PL",
       "probabilities": {
-        "home": 28.6,
-        "draw": 28.0,
-        "away": 43.4
+        "home": 31.4,
+        "draw": 27.5,
+        "away": 41.1
       }
     },
     {
@@ -1002,13 +769,6 @@
         "home": 13.0,
         "draw": 21.1,
         "away": 65.9
-      },
-      "odds": {
-        "bookmaker": "1xBet",
-        "updated_at": "2026-12-02T09:49:12Z",
-        "home": 4.98,
-        "draw": 4.45,
-        "away": 1.7
       }
     },
     {
@@ -1018,9 +778,9 @@
       "competition": "La Liga",
       "competition_code": "PD",
       "probabilities": {
-        "home": 34.1,
-        "draw": 23.3,
-        "away": 42.6
+        "home": 28.4,
+        "draw": 22.3,
+        "away": 49.3
       }
     },
     {
@@ -1078,9 +838,9 @@
       "competition": "Premier League",
       "competition_code": "PL",
       "probabilities": {
-        "home": 42.9,
-        "draw": 29.5,
-        "away": 27.6
+        "home": 48.3,
+        "draw": 28.7,
+        "away": 23.0
       }
     },
     {
@@ -1117,13 +877,6 @@
         "home": 24.2,
         "draw": 27.2,
         "away": 48.6
-      },
-      "odds": {
-        "bookmaker": "Winamax (DE)",
-        "updated_at": "2026-12-02T09:48:40Z",
-        "home": 2.4,
-        "draw": 2.95,
-        "away": 3.0
       }
     },
     {
@@ -1169,9 +922,9 @@
       "competition": "La Liga",
       "competition_code": "PD",
       "probabilities": {
-        "home": 45.8,
-        "draw": 28.4,
-        "away": 25.8
+        "home": 41.1,
+        "draw": 27.5,
+        "away": 31.4
       }
     },
     {
@@ -1220,13 +973,6 @@
         "home": 51.4,
         "draw": 23.1,
         "away": 25.4
-      },
-      "odds": {
-        "bookmaker": "Winamax (DE)",
-        "updated_at": "2026-12-02T09:48:40Z",
-        "home": 1.4,
-        "draw": 4.6,
-        "away": 6.25
       }
     },
     {
@@ -1575,13 +1321,6 @@
         "home": 49.0,
         "draw": 24.9,
         "away": 26.2
-      },
-      "odds": {
-        "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-02T09:49:02Z",
-        "home": 2.24,
-        "draw": 3.56,
-        "away": 3.13
       }
     },
     {
@@ -1618,13 +1357,6 @@
         "home": 30.4,
         "draw": 25.5,
         "away": 44.1
-      },
-      "odds": {
-        "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-02T09:49:00Z",
-        "home": 3.33,
-        "draw": 3.37,
-        "away": 2.22
       }
     },
     {
@@ -1697,13 +1429,6 @@
         "home": 38.3,
         "draw": 23.4,
         "away": 38.3
-      },
-      "odds": {
-        "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-02T09:49:02Z",
-        "home": 1.43,
-        "draw": 5.3,
-        "away": 6.04
       }
     },
     {
@@ -1716,13 +1441,6 @@
         "home": 22.0,
         "draw": 20.2,
         "away": 57.8
-      },
-      "odds": {
-        "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-02T09:49:02Z",
-        "home": 3.72,
-        "draw": 4.27,
-        "away": 1.83
       }
     },
     {
@@ -1732,9 +1450,33 @@
       "competition": "Premier League",
       "competition_code": "PL",
       "probabilities": {
-        "home": 21.2,
+        "home": 23.7,
         "draw": 25.0,
-        "away": 53.8
+        "away": 51.3
+      }
+    },
+    {
+      "date": "2026-12-12T15:00:00Z",
+      "home_team": "Liverpool FC",
+      "away_team": "Leeds United FC",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "probabilities": {
+        "home": 44.1,
+        "draw": 25.5,
+        "away": 30.4
+      }
+    },
+    {
+      "date": "2026-12-12T15:00:00Z",
+      "home_team": "Fulham FC",
+      "away_team": "Brentford FC",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "probabilities": {
+        "home": 18.7,
+        "draw": 25.0,
+        "away": 56.4
       }
     },
     {
@@ -1759,6 +1501,13 @@
         "home": 31.2,
         "draw": 21.5,
         "away": 47.3
+      },
+      "odds": {
+        "bookmaker": "Unibet (FR)",
+        "updated_at": "2026-12-03T09:58:26Z",
+        "home": 1.64,
+        "draw": 3.5,
+        "away": 3.4
       }
     },
     {
@@ -1783,6 +1532,13 @@
         "home": 49.1,
         "draw": 23.9,
         "away": 27.0
+      },
+      "odds": {
+        "bookmaker": "Pinnacle",
+        "updated_at": "2026-12-03T09:58:46Z",
+        "home": 1.44,
+        "draw": 5.1,
+        "away": 6.11
       }
     },
     {
@@ -1799,21 +1555,26 @@
     },
     {
       "date": "2026-12-12T17:30:00Z",
+      "home_team": "Manchester City FC",
+      "away_team": "Chelsea FC",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "probabilities": {
+        "home": 39.9,
+        "draw": 24.7,
+        "away": 35.4
+      }
+    },
+    {
+      "date": "2026-12-12T17:30:00Z",
       "home_team": "Málaga CF",
       "away_team": "FC Barcelona",
       "competition": "La Liga",
       "competition_code": "PD",
       "probabilities": {
-        "home": 16.3,
-        "draw": 16.7,
-        "away": 67.0
-      },
-      "odds": {
-        "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-02T09:49:00Z",
-        "home": 12.63,
-        "draw": 9.72,
-        "away": 1.14
+        "home": 13.8,
+        "draw": 15.6,
+        "away": 70.7
       }
     },
     {
@@ -1826,13 +1587,6 @@
         "home": 29.4,
         "draw": 23.8,
         "away": 46.9
-      },
-      "odds": {
-        "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-02T09:49:02Z",
-        "home": 2.75,
-        "draw": 3.78,
-        "away": 2.39
       }
     },
     {
@@ -1986,9 +1740,9 @@
       "competition": "La Liga",
       "competition_code": "PD",
       "probabilities": {
-        "home": 56.4,
+        "home": 51.3,
         "draw": 25.0,
-        "away": 18.7
+        "away": 23.7
       }
     },
     {
@@ -2013,6 +1767,42 @@
         "home": 23.9,
         "draw": 18.7,
         "away": 57.4
+      }
+    },
+    {
+      "date": "2026-12-13T14:00:00Z",
+      "home_team": "Sunderland AFC",
+      "away_team": "Nottingham Forest FC",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "probabilities": {
+        "home": 29.6,
+        "draw": 26.6,
+        "away": 43.8
+      }
+    },
+    {
+      "date": "2026-12-13T14:00:00Z",
+      "home_team": "Brighton & Hove Albion FC",
+      "away_team": "Everton FC",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "probabilities": {
+        "home": 39.9,
+        "draw": 30.6,
+        "away": 29.5
+      }
+    },
+    {
+      "date": "2026-12-13T14:00:00Z",
+      "home_team": "Arsenal FC",
+      "away_team": "AFC Bournemouth",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "probabilities": {
+        "home": 25.8,
+        "draw": 28.4,
+        "away": 45.8
       }
     },
     {
@@ -2113,6 +1903,18 @@
     },
     {
       "date": "2026-12-13T16:30:00Z",
+      "home_team": "Coventry City FC",
+      "away_team": "Aston Villa FC",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "probabilities": {
+        "home": 36.8,
+        "draw": 22.3,
+        "away": 40.9
+      }
+    },
+    {
+      "date": "2026-12-13T16:30:00Z",
       "home_team": "TSG 1899 Hoffenheim",
       "away_team": "FC Bayern München",
       "competition": "Bundesliga",
@@ -2133,6 +1935,18 @@
         "home": 32.3,
         "draw": 22.8,
         "away": 44.9
+      }
+    },
+    {
+      "date": "2026-12-13T17:30:00Z",
+      "home_team": "Real Sociedad de Fútbol",
+      "away_team": "Getafe CF",
+      "competition": "La Liga",
+      "competition_code": "PD",
+      "probabilities": {
+        "home": 38.3,
+        "draw": 23.4,
+        "away": 38.3
       }
     },
     {
@@ -2157,6 +1971,18 @@
         "home": 49.4,
         "draw": 21.0,
         "away": 29.6
+      }
+    },
+    {
+      "date": "2026-12-13T19:00:00Z",
+      "home_team": "Crystal Palace FC",
+      "away_team": "Manchester United FC",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "probabilities": {
+        "home": 47.5,
+        "draw": 20.3,
+        "away": 32.2
       }
     },
     {
@@ -2193,6 +2019,18 @@
         "home": 21.7,
         "draw": 22.3,
         "away": 56.0
+      }
+    },
+    {
+      "date": "2026-12-13T20:00:00Z",
+      "home_team": "Real Madrid CF",
+      "away_team": "CA Osasuna",
+      "competition": "La Liga",
+      "competition_code": "PD",
+      "probabilities": {
+        "home": 65.9,
+        "draw": 21.1,
+        "away": 13.0
       }
     },
     {
