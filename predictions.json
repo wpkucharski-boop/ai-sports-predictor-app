@@ -1,7 +1,7 @@
 {
   "sport": "football",
   "competition": "Multiple Leagues",
-  "updated_at": "2026-12-15T09:22:58.837867+00:00",
+  "updated_at": "2026-12-16T08:16:48.638387+00:00",
   "model": "Poisson - ostatnie 5 meczow",
   "leagues": {
     "PL": "Premier League",
@@ -18,30 +18,6 @@
     "EC": "European Championship"
   },
   "predictions": [
-    {
-      "date": "2026-12-14T20:00:00Z",
-      "home_team": "RCD Espanyol de Barcelona",
-      "away_team": "RC Celta de Vigo",
-      "competition": "La Liga",
-      "competition_code": "PD",
-      "probabilities": {
-        "home": 62.1,
-        "draw": 25.8,
-        "away": 12.2
-      }
-    },
-    {
-      "date": "2026-12-14T20:15:00Z",
-      "home_team": "Sport Lisboa e Benfica",
-      "away_team": "Sporting Clube de Braga",
-      "competition": "Primeira Liga",
-      "competition_code": "PPL",
-      "probabilities": {
-        "home": 53.8,
-        "draw": 23.1,
-        "away": 23.1
-      }
-    },
     {
       "date": "2026-12-18T17:30:00Z",
       "home_team": "Frosinone Calcio",
@@ -100,13 +76,6 @@
         "home": 38.3,
         "draw": 28.3,
         "away": 33.4
-      },
-      "odds": {
-        "bookmaker": "LeoVegas (SE)",
-        "updated_at": "2026-12-15T09:19:26Z",
-        "home": 1.93,
-        "draw": 3.75,
-        "away": 4.0
       }
     },
     {
@@ -119,6 +88,13 @@
         "home": 51.3,
         "draw": 25.0,
         "away": 23.7
+      },
+      "odds": {
+        "bookmaker": "Marathon Bet",
+        "updated_at": "2026-12-16T08:13:16Z",
+        "home": 1.91,
+        "draw": 3.94,
+        "away": 3.76
       }
     },
     {
@@ -131,13 +107,6 @@
         "home": 28.4,
         "draw": 22.3,
         "away": 49.3
-      },
-      "odds": {
-        "bookmaker": "Unibet (NL)",
-        "updated_at": "2026-12-15T09:19:26Z",
-        "home": 2.25,
-        "draw": 3.55,
-        "away": 2.7
       }
     },
     {
@@ -150,13 +119,6 @@
         "home": 29.6,
         "draw": 26.6,
         "away": 43.8
-      },
-      "odds": {
-        "bookmaker": "PMU (FR)",
-        "updated_at": "2026-12-15T09:19:44Z",
-        "home": 1.68,
-        "draw": 3.4,
-        "away": 4.1
       }
     },
     {
@@ -169,13 +131,6 @@
         "home": 36.8,
         "draw": 26.4,
         "away": 36.8
-      },
-      "odds": {
-        "bookmaker": "Unibet (NL)",
-        "updated_at": "2026-12-15T09:19:26Z",
-        "home": 2.7,
-        "draw": 3.3,
-        "away": 2.35
       }
     },
     {
@@ -188,13 +143,6 @@
         "home": 42.3,
         "draw": 24.2,
         "away": 33.5
-      },
-      "odds": {
-        "bookmaker": "Unibet (NL)",
-        "updated_at": "2026-12-15T09:19:26Z",
-        "home": 1.54,
-        "draw": 3.95,
-        "away": 5.1
       }
     },
     {
@@ -207,13 +155,6 @@
         "home": 24.7,
         "draw": 21.6,
         "away": 53.7
-      },
-      "odds": {
-        "bookmaker": "Unibet (NL)",
-        "updated_at": "2026-12-15T09:19:26Z",
-        "home": 2.38,
-        "draw": 3.35,
-        "away": 2.63
       }
     },
     {
@@ -226,6 +167,13 @@
         "home": 47.0,
         "draw": 22.9,
         "away": 30.0
+      },
+      "odds": {
+        "bookmaker": "Coolbet",
+        "updated_at": "2026-12-16T08:12:53Z",
+        "home": 1.52,
+        "draw": 4.5,
+        "away": 5.75
       }
     },
     {
@@ -298,6 +246,13 @@
         "home": 56.3,
         "draw": 24.0,
         "away": 19.8
+      },
+      "odds": {
+        "bookmaker": "1xBet",
+        "updated_at": "2026-12-16T08:13:29Z",
+        "home": 1.87,
+        "draw": 3.78,
+        "away": 4.62
       }
     },
     {
@@ -307,9 +262,16 @@
       "competition": "Premier League",
       "competition_code": "PL",
       "probabilities": {
-        "home": 32.9,
-        "draw": 25.1,
-        "away": 42.0
+        "home": 27.0,
+        "draw": 23.9,
+        "away": 49.1
+      },
+      "odds": {
+        "bookmaker": "888sport",
+        "updated_at": "2026-12-16T08:13:16Z",
+        "home": 1.22,
+        "draw": 6.5,
+        "away": 10.0
       }
     },
     {
@@ -322,6 +284,13 @@
         "home": 51.5,
         "draw": 22.4,
         "away": 26.2
+      },
+      "odds": {
+        "bookmaker": "Marathon Bet",
+        "updated_at": "2026-12-16T08:13:16Z",
+        "home": 1.39,
+        "draw": 5.05,
+        "away": 8.0
       }
     },
     {
@@ -334,13 +303,6 @@
         "home": 48.0,
         "draw": 30.4,
         "away": 21.6
-      },
-      "odds": {
-        "bookmaker": "Betclic (FR)",
-        "updated_at": "2026-12-15T09:19:07Z",
-        "home": 1.36,
-        "draw": 4.2,
-        "away": 5.9
       }
     },
     {
@@ -353,13 +315,6 @@
         "home": 21.2,
         "draw": 25.0,
         "away": 53.8
-      },
-      "odds": {
-        "bookmaker": "Unibet (NL)",
-        "updated_at": "2026-12-15T09:19:26Z",
-        "home": 2.85,
-        "draw": 3.4,
-        "away": 2.2
       }
     },
     {
@@ -372,13 +327,6 @@
         "home": 23.2,
         "draw": 31.9,
         "away": 44.9
-      },
-      "odds": {
-        "bookmaker": "PMU (FR)",
-        "updated_at": "2026-12-15T09:19:44Z",
-        "home": 2.25,
-        "draw": 3.1,
-        "away": 2.75
       }
     },
     {
@@ -391,13 +339,6 @@
         "home": 46.1,
         "draw": 27.0,
         "away": 26.9
-      },
-      "odds": {
-        "bookmaker": "LeoVegas (SE)",
-        "updated_at": "2026-12-15T09:19:26Z",
-        "home": 2.38,
-        "draw": 3.45,
-        "away": 3.1
       }
     },
     {
@@ -410,13 +351,6 @@
         "home": 42.3,
         "draw": 31.3,
         "away": 26.4
-      },
-      "odds": {
-        "bookmaker": "LeoVegas (SE)",
-        "updated_at": "2026-12-15T09:19:26Z",
-        "home": 2.6,
-        "draw": 3.35,
-        "away": 2.85
       }
     },
     {
@@ -429,13 +363,6 @@
         "home": 30.4,
         "draw": 25.5,
         "away": 44.1
-      },
-      "odds": {
-        "bookmaker": "PMU (FR)",
-        "updated_at": "2026-12-15T09:19:44Z",
-        "home": 1.48,
-        "draw": 4.0,
-        "away": 5.0
       }
     },
     {
@@ -445,9 +372,9 @@
       "competition": "La Liga",
       "competition_code": "PD",
       "probabilities": {
-        "home": 31.4,
-        "draw": 31.8,
-        "away": 36.8
+        "home": 34.6,
+        "draw": 30.9,
+        "away": 34.6
       }
     },
     {
@@ -481,9 +408,16 @@
       "competition": "Premier League",
       "competition_code": "PL",
       "probabilities": {
-        "home": 32.5,
-        "draw": 29.9,
-        "away": 37.6
+        "home": 35.4,
+        "draw": 29.1,
+        "away": 35.4
+      },
+      "odds": {
+        "bookmaker": "Pinnacle",
+        "updated_at": "2026-12-16T08:13:40Z",
+        "home": 1.91,
+        "draw": 3.99,
+        "away": 3.89
       }
     },
     {
@@ -496,6 +430,13 @@
         "home": 20.8,
         "draw": 23.1,
         "away": 56.1
+      },
+      "odds": {
+        "bookmaker": "Unibet (FR)",
+        "updated_at": "2026-12-16T08:13:42Z",
+        "home": 2.95,
+        "draw": 3.4,
+        "away": 2.1
       }
     },
     {
@@ -541,9 +482,9 @@
       "competition": "Serie A",
       "competition_code": "SA",
       "probabilities": {
-        "home": 42.9,
-        "draw": 22.5,
-        "away": 34.6
+        "home": 49.4,
+        "draw": 21.6,
+        "away": 29.0
       }
     },
     {
@@ -652,6 +593,13 @@
         "home": 51.0,
         "draw": 29.0,
         "away": 20.1
+      },
+      "odds": {
+        "bookmaker": "Pinnacle",
+        "updated_at": "2026-12-16T08:13:40Z",
+        "home": 1.33,
+        "draw": 5.75,
+        "away": 9.34
       }
     },
     {
@@ -664,6 +612,13 @@
         "home": 49.1,
         "draw": 23.9,
         "away": 27.0
+      },
+      "odds": {
+        "bookmaker": "Pinnacle",
+        "updated_at": "2026-12-16T08:13:40Z",
+        "home": 2.14,
+        "draw": 3.43,
+        "away": 3.67
       }
     },
     {
@@ -676,6 +631,13 @@
         "home": 38.3,
         "draw": 23.4,
         "away": 38.3
+      },
+      "odds": {
+        "bookmaker": "Pinnacle",
+        "updated_at": "2026-12-16T08:13:40Z",
+        "home": 2.4,
+        "draw": 3.38,
+        "away": 3.16
       }
     },
     {
@@ -697,9 +659,9 @@
       "competition": "Serie A",
       "competition_code": "SA",
       "probabilities": {
-        "home": 33.4,
-        "draw": 28.3,
-        "away": 38.3
+        "home": 28.6,
+        "draw": 28.0,
+        "away": 43.4
       }
     },
     {
@@ -721,9 +683,9 @@
       "competition": "La Liga",
       "competition_code": "PD",
       "probabilities": {
-        "home": 22.0,
-        "draw": 18.6,
-        "away": 59.4
+        "home": 26.6,
+        "draw": 19.9,
+        "away": 53.5
       }
     },
     {
@@ -760,6 +722,13 @@
         "home": 62.0,
         "draw": 19.2,
         "away": 18.8
+      },
+      "odds": {
+        "bookmaker": "Pinnacle",
+        "updated_at": "2026-12-16T08:13:40Z",
+        "home": 1.38,
+        "draw": 5.48,
+        "away": 7.96
       }
     },
     {
@@ -781,9 +750,9 @@
       "competition": "Serie A",
       "competition_code": "SA",
       "probabilities": {
-        "home": 44.7,
-        "draw": 23.6,
-        "away": 31.7
+        "home": 35.9,
+        "draw": 23.8,
+        "away": 40.3
       }
     },
     {
@@ -853,9 +822,9 @@
       "competition": "Serie A",
       "competition_code": "SA",
       "probabilities": {
-        "home": 34.1,
-        "draw": 27.0,
-        "away": 38.9
+        "home": 48.8,
+        "draw": 26.0,
+        "away": 25.2
       }
     },
     {
@@ -904,6 +873,13 @@
         "home": 27.2,
         "draw": 19.4,
         "away": 53.4
+      },
+      "odds": {
+        "bookmaker": "Pinnacle",
+        "updated_at": "2026-12-16T08:13:40Z",
+        "home": 2.03,
+        "draw": 3.91,
+        "away": 3.53
       }
     },
     {
@@ -964,6 +940,13 @@
         "home": 42.6,
         "draw": 23.3,
         "away": 34.1
+      },
+      "odds": {
+        "bookmaker": "Winamax (DE)",
+        "updated_at": "2026-12-16T08:13:01Z",
+        "home": 2.15,
+        "draw": 3.3,
+        "away": 2.8
       }
     },
     {
@@ -1000,6 +983,13 @@
         "home": 27.8,
         "draw": 25.8,
         "away": 46.4
+      },
+      "odds": {
+        "bookmaker": "Winamax (FR)",
+        "updated_at": "2026-12-16T08:13:31Z",
+        "home": 1.8,
+        "draw": 3.1,
+        "away": 3.55
       }
     },
     {
@@ -1012,6 +1002,13 @@
         "home": 31.4,
         "draw": 31.8,
         "away": 36.8
+      },
+      "odds": {
+        "bookmaker": "Betclic (FR)",
+        "updated_at": "2026-12-16T08:13:13Z",
+        "home": 3.2,
+        "draw": 3.3,
+        "away": 1.94
       }
     },
     {
@@ -1021,9 +1018,16 @@
       "competition": "Premier League",
       "competition_code": "PL",
       "probabilities": {
-        "home": 48.3,
-        "draw": 28.7,
-        "away": 23.0
+        "home": 45.8,
+        "draw": 28.4,
+        "away": 25.8
+      },
+      "odds": {
+        "bookmaker": "Marathon Bet",
+        "updated_at": "2026-12-16T08:13:17Z",
+        "home": 2.14,
+        "draw": 3.55,
+        "away": 3.4
       }
     },
     {
@@ -1036,6 +1040,13 @@
         "home": 6.4,
         "draw": 15.4,
         "away": 78.2
+      },
+      "odds": {
+        "bookmaker": "Winamax (DE)",
+        "updated_at": "2026-12-16T08:13:01Z",
+        "home": 3.5,
+        "draw": 3.7,
+        "away": 1.74
       }
     },
     {
@@ -1117,9 +1128,16 @@
       "competition": "Premier League",
       "competition_code": "PL",
       "probabilities": {
-        "home": 41.1,
-        "draw": 27.5,
-        "away": 31.4
+        "home": 48.8,
+        "draw": 26.0,
+        "away": 25.2
+      },
+      "odds": {
+        "bookmaker": "Pinnacle",
+        "updated_at": "2026-12-16T08:13:40Z",
+        "home": 5.17,
+        "draw": 4.41,
+        "away": 1.58
       }
     },
     {
@@ -1132,6 +1150,13 @@
         "home": 42.0,
         "draw": 25.1,
         "away": 32.9
+      },
+      "odds": {
+        "bookmaker": "Pinnacle",
+        "updated_at": "2026-12-16T08:13:40Z",
+        "home": 4.01,
+        "draw": 4.05,
+        "away": 1.81
       }
     },
     {
@@ -1144,6 +1169,13 @@
         "home": 25.8,
         "draw": 18.9,
         "away": 55.4
+      },
+      "odds": {
+        "bookmaker": "Pinnacle",
+        "updated_at": "2026-12-16T08:13:40Z",
+        "home": 4.33,
+        "draw": 4.3,
+        "away": 1.7
       }
     },
     {
@@ -1168,6 +1200,13 @@
         "home": 23.9,
         "draw": 22.3,
         "away": 53.7
+      },
+      "odds": {
+        "bookmaker": "Pinnacle",
+        "updated_at": "2026-12-16T08:13:40Z",
+        "home": 2.12,
+        "draw": 3.67,
+        "away": 3.3
       }
     },
     {
@@ -1180,6 +1219,13 @@
         "home": 30.1,
         "draw": 20.4,
         "away": 49.5
+      },
+      "odds": {
+        "bookmaker": "Pinnacle",
+        "updated_at": "2026-12-16T08:13:40Z",
+        "home": 6.68,
+        "draw": 4.81,
+        "away": 1.44
       }
     },
     {
@@ -1261,9 +1307,9 @@
       "competition": "Serie A",
       "competition_code": "SA",
       "probabilities": {
-        "home": 31.4,
+        "home": 41.1,
         "draw": 27.5,
-        "away": 41.1
+        "away": 31.4
       }
     },
     {
@@ -1357,9 +1403,9 @@
       "competition": "Serie A",
       "competition_code": "SA",
       "probabilities": {
-        "home": 19.8,
-        "draw": 24.0,
-        "away": 56.3
+        "home": 23.7,
+        "draw": 25.0,
+        "away": 51.3
       }
     },
     {
@@ -1369,9 +1415,9 @@
       "competition": "La Liga",
       "competition_code": "PD",
       "probabilities": {
-        "home": 14.1,
-        "draw": 18.9,
-        "away": 67.0
+        "home": 13.2,
+        "draw": 18.0,
+        "away": 68.8
       }
     },
     {
@@ -1456,6 +1502,13 @@
         "home": 35.9,
         "draw": 23.8,
         "away": 40.3
+      },
+      "odds": {
+        "bookmaker": "1xBet",
+        "updated_at": "2026-12-16T08:13:30Z",
+        "home": 2.01,
+        "draw": 3.81,
+        "away": 3.92
       }
     },
     {
@@ -1465,9 +1518,9 @@
       "competition": "Serie A",
       "competition_code": "SA",
       "probabilities": {
-        "home": 30.6,
-        "draw": 22.2,
-        "away": 47.2
+        "home": 20.0,
+        "draw": 20.0,
+        "away": 60.1
       }
     },
     {
@@ -1504,6 +1557,13 @@
         "home": 80.6,
         "draw": 14.5,
         "away": 5.0
+      },
+      "odds": {
+        "bookmaker": "1xBet",
+        "updated_at": "2026-12-16T08:13:30Z",
+        "home": 1.13,
+        "draw": 10.5,
+        "away": 26.0
       }
     },
     {
@@ -1576,6 +1636,13 @@
         "home": 22.0,
         "draw": 20.2,
         "away": 57.8
+      },
+      "odds": {
+        "bookmaker": "1xBet",
+        "updated_at": "2026-12-16T08:13:30Z",
+        "home": 2.79,
+        "draw": 3.61,
+        "away": 2.63
       }
     },
     {
@@ -1585,9 +1652,9 @@
       "competition": "Serie A",
       "competition_code": "SA",
       "probabilities": {
-        "home": 23.7,
-        "draw": 25.0,
-        "away": 51.3
+        "home": 30.4,
+        "draw": 25.5,
+        "away": 44.1
       }
     },
     {
@@ -1609,9 +1676,9 @@
       "competition": "La Liga",
       "competition_code": "PD",
       "probabilities": {
-        "home": 31.1,
-        "draw": 24.5,
-        "away": 44.4
+        "home": 37.4,
+        "draw": 25.3,
+        "away": 37.4
       }
     },
     {
@@ -1624,6 +1691,30 @@
         "home": 36.8,
         "draw": 31.8,
         "away": 31.4
+      }
+    },
+    {
+      "date": "2027-01-04T20:00:00Z",
+      "home_team": "Real Betis Balompié",
+      "away_team": "Deportivo Alavés",
+      "competition": "La Liga",
+      "competition_code": "PD",
+      "probabilities": {
+        "home": 36.8,
+        "draw": 22.3,
+        "away": 40.9
+      }
+    },
+    {
+      "date": "2027-01-04T20:15:00Z",
+      "home_team": "GD Estoril Praia",
+      "away_team": "CS Marítimo",
+      "competition": "Primeira Liga",
+      "competition_code": "PPL",
+      "probabilities": {
+        "home": 44.9,
+        "draw": 22.8,
+        "away": 32.3
       }
     },
     {
@@ -2071,7 +2162,7 @@
       },
       "odds": {
         "bookmaker": "1xBet",
-        "updated_at": "2026-12-15T09:18:52Z",
+        "updated_at": "2026-12-16T08:13:36Z",
         "home": 2.06,
         "draw": 3.87,
         "away": 3.7
