@@ -1,7 +1,7 @@
 {
   "sport": "football",
   "competition": "Multiple Leagues",
-  "updated_at": "2026-12-18T08:19:48.618745+00:00",
+  "updated_at": "2026-12-19T07:59:34.368528+00:00",
   "model": "Poisson - ostatnie 5 meczow",
   "leagues": {
     "PL": "Premier League",
@@ -18,66 +18,6 @@
     "EC": "European Championship"
   },
   "predictions": [
-    {
-      "date": "2026-12-18T17:30:00Z",
-      "home_team": "Frosinone Calcio",
-      "away_team": "SS Lazio",
-      "competition": "Serie A",
-      "competition_code": "SA",
-      "probabilities": {
-        "home": 28.1,
-        "draw": 20.4,
-        "away": 51.5
-      }
-    },
-    {
-      "date": "2026-12-18T19:00:00Z",
-      "home_team": "Telstar 1963",
-      "away_team": "Willem II Tilburg",
-      "competition": "Eredivisie",
-      "competition_code": "DED",
-      "probabilities": {
-        "home": 22.6,
-        "draw": 26.1,
-        "away": 51.3
-      }
-    },
-    {
-      "date": "2026-12-18T19:30:00Z",
-      "home_team": "FC Bayern München",
-      "away_team": "SV Werder Bremen",
-      "competition": "Bundesliga",
-      "competition_code": "BL1",
-      "probabilities": {
-        "home": 39.4,
-        "draw": 25.8,
-        "away": 34.8
-      }
-    },
-    {
-      "date": "2026-12-18T19:45:00Z",
-      "home_team": "US Lecce",
-      "away_team": "FC Internazionale Milano",
-      "competition": "Serie A",
-      "competition_code": "SA",
-      "probabilities": {
-        "home": 21.4,
-        "draw": 19.0,
-        "away": 59.6
-      }
-    },
-    {
-      "date": "2026-12-18T20:00:00Z",
-      "home_team": "West Bromwich Albion FC",
-      "away_team": "Sheffield United FC",
-      "competition": "Championship",
-      "competition_code": "ELC",
-      "probabilities": {
-        "home": 38.3,
-        "draw": 28.3,
-        "away": 33.4
-      }
-    },
     {
       "date": "2026-12-19T12:30:00Z",
       "home_team": "Brentford FC",
@@ -100,6 +40,13 @@
         "home": 28.4,
         "draw": 22.3,
         "away": 49.3
+      },
+      "odds": {
+        "bookmaker": "Unibet (NL)",
+        "updated_at": "2026-12-19T07:55:51Z",
+        "home": 2.5,
+        "draw": 3.5,
+        "away": 2.43
       }
     },
     {
@@ -112,6 +59,13 @@
         "home": 29.6,
         "draw": 26.6,
         "away": 43.8
+      },
+      "odds": {
+        "bookmaker": "PMU (FR)",
+        "updated_at": "2026-12-19T07:55:35Z",
+        "home": 1.68,
+        "draw": 3.45,
+        "away": 4.1
       }
     },
     {
@@ -124,6 +78,13 @@
         "home": 36.8,
         "draw": 26.4,
         "away": 36.8
+      },
+      "odds": {
+        "bookmaker": "Unibet (NL)",
+        "updated_at": "2026-12-19T07:55:51Z",
+        "home": 2.65,
+        "draw": 3.4,
+        "away": 2.35
       }
     },
     {
@@ -136,6 +97,13 @@
         "home": 42.3,
         "draw": 24.2,
         "away": 33.5
+      },
+      "odds": {
+        "bookmaker": "Unibet (NL)",
+        "updated_at": "2026-12-19T07:55:51Z",
+        "home": 1.54,
+        "draw": 3.95,
+        "away": 5.2
       }
     },
     {
@@ -148,6 +116,13 @@
         "home": 24.7,
         "draw": 21.6,
         "away": 53.7
+      },
+      "odds": {
+        "bookmaker": "Unibet (NL)",
+        "updated_at": "2026-12-19T07:55:51Z",
+        "home": 2.38,
+        "draw": 3.35,
+        "away": 2.63
       }
     },
     {
@@ -268,6 +243,13 @@
         "home": 48.0,
         "draw": 30.4,
         "away": 21.6
+      },
+      "odds": {
+        "bookmaker": "Betclic (FR)",
+        "updated_at": "2026-12-19T07:54:33Z",
+        "home": 1.38,
+        "draw": 4.5,
+        "away": 6.6
       }
     },
     {
@@ -280,6 +262,13 @@
         "home": 21.2,
         "draw": 25.0,
         "away": 53.8
+      },
+      "odds": {
+        "bookmaker": "Unibet (NL)",
+        "updated_at": "2026-12-19T07:55:51Z",
+        "home": 2.95,
+        "draw": 3.4,
+        "away": 2.14
       }
     },
     {
@@ -292,6 +281,13 @@
         "home": 23.2,
         "draw": 31.9,
         "away": 44.9
+      },
+      "odds": {
+        "bookmaker": "PMU (FR)",
+        "updated_at": "2026-12-19T07:55:35Z",
+        "home": 2.4,
+        "draw": 3.1,
+        "away": 2.55
       }
     },
     {
@@ -304,6 +300,13 @@
         "home": 46.1,
         "draw": 27.0,
         "away": 26.9
+      },
+      "odds": {
+        "bookmaker": "LeoVegas (SE)",
+        "updated_at": "2026-12-19T07:56:23Z",
+        "home": 2.35,
+        "draw": 3.45,
+        "away": 3.15
       }
     },
     {
@@ -316,6 +319,13 @@
         "home": 42.3,
         "draw": 31.3,
         "away": 26.4
+      },
+      "odds": {
+        "bookmaker": "LeoVegas (SE)",
+        "updated_at": "2026-12-19T07:56:23Z",
+        "home": 2.38,
+        "draw": 3.35,
+        "away": 3.2
       }
     },
     {
@@ -328,6 +338,13 @@
         "home": 30.4,
         "draw": 25.5,
         "away": 44.1
+      },
+      "odds": {
+        "bookmaker": "PMU (FR)",
+        "updated_at": "2026-12-19T07:55:35Z",
+        "home": 1.5,
+        "draw": 3.95,
+        "away": 4.9
       }
     },
     {
@@ -415,10 +432,10 @@
       },
       "odds": {
         "bookmaker": "Betsson",
-        "updated_at": "2026-12-18T08:11:22Z",
-        "home": 2.53,
-        "draw": 3.57,
-        "away": 2.53
+        "updated_at": "2026-12-19T07:56:21Z",
+        "home": 2.69,
+        "draw": 3.45,
+        "away": 2.45
       }
     },
     {
@@ -431,6 +448,13 @@
         "home": 42.0,
         "draw": 25.1,
         "away": 32.9
+      },
+      "odds": {
+        "bookmaker": "Unibet (SE)",
+        "updated_at": "2026-12-19T07:56:09Z",
+        "home": 2.4,
+        "draw": 3.05,
+        "away": 2.75
       }
     },
     {
@@ -443,13 +467,6 @@
         "home": 49.4,
         "draw": 21.6,
         "away": 29.0
-      },
-      "odds": {
-        "bookmaker": "Unibet (FR)",
-        "updated_at": "2026-12-18T08:15:54Z",
-        "home": 1.85,
-        "draw": 3.4,
-        "away": 3.6
       }
     },
     {
@@ -657,10 +674,10 @@
       },
       "odds": {
         "bookmaker": "LeoVegas (SE)",
-        "updated_at": "2026-12-18T08:16:15Z",
-        "home": 4.4,
-        "draw": 4.1,
-        "away": 1.55
+        "updated_at": "2026-12-19T07:56:17Z",
+        "home": 4.35,
+        "draw": 4.0,
+        "away": 1.56
       }
     },
     {
@@ -841,6 +858,13 @@
         "home": 16.9,
         "draw": 18.9,
         "away": 64.3
+      },
+      "odds": {
+        "bookmaker": "Pinnacle",
+        "updated_at": "2026-12-19T07:56:26Z",
+        "home": 7.04,
+        "draw": 4.53,
+        "away": 1.45
       }
     },
     {
@@ -898,9 +922,9 @@
       "competition": "Championship",
       "competition_code": "ELC",
       "probabilities": {
-        "home": 36.8,
-        "draw": 26.4,
-        "away": 36.8
+        "home": 32.2,
+        "draw": 26.2,
+        "away": 41.6
       }
     },
     {
@@ -1021,6 +1045,18 @@
         "home": 26.8,
         "draw": 35.1,
         "away": 38.2
+      }
+    },
+    {
+      "date": "2026-12-26T15:00:00Z",
+      "home_team": "Cardiff City FC",
+      "away_team": "Millwall FC",
+      "competition": "Championship",
+      "competition_code": "ELC",
+      "probabilities": {
+        "home": 34.1,
+        "draw": 23.3,
+        "away": 42.6
       }
     },
     {
@@ -1201,13 +1237,6 @@
         "home": 36.8,
         "draw": 26.4,
         "away": 36.8
-      },
-      "odds": {
-        "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-18T08:16:40Z",
-        "home": 2.29,
-        "draw": 3.39,
-        "away": 3.17
       }
     },
     {
@@ -1571,6 +1600,30 @@
       }
     },
     {
+      "date": "2027-01-05T17:30:00Z",
+      "home_team": "Genoa CFC",
+      "away_team": "AC Monza",
+      "competition": "Serie A",
+      "competition_code": "SA",
+      "probabilities": {
+        "home": 23.1,
+        "draw": 23.1,
+        "away": 53.8
+      }
+    },
+    {
+      "date": "2027-01-05T17:30:00Z",
+      "home_team": "Venezia FC",
+      "away_team": "AS Roma",
+      "competition": "Serie A",
+      "competition_code": "SA",
+      "probabilities": {
+        "home": 15.1,
+        "draw": 21.5,
+        "away": 63.3
+      }
+    },
+    {
       "date": "2027-01-08T19:00:00Z",
       "home_team": "FC Twente '65",
       "away_team": "Fortuna Sittard",
@@ -1673,9 +1726,9 @@
       "competition": "Bundesliga",
       "competition_code": "BL1",
       "probabilities": {
-        "home": 27.0,
-        "draw": 23.9,
-        "away": 49.1
+        "home": 24.6,
+        "draw": 24.0,
+        "away": 51.4
       }
     },
     {
@@ -1697,9 +1750,9 @@
       "competition": "Eredivisie",
       "competition_code": "DED",
       "probabilities": {
-        "home": 18.7,
-        "draw": 25.0,
-        "away": 56.4
+        "home": 15.0,
+        "draw": 23.5,
+        "away": 61.4
       }
     },
     {
@@ -1745,9 +1798,9 @@
       "competition": "Eredivisie",
       "competition_code": "DED",
       "probabilities": {
-        "home": 44.7,
-        "draw": 23.6,
-        "away": 31.7
+        "home": 39.9,
+        "draw": 24.7,
+        "away": 35.4
       }
     },
     {
@@ -1757,9 +1810,9 @@
       "competition": "Bundesliga",
       "competition_code": "BL1",
       "probabilities": {
-        "home": 55.8,
-        "draw": 20.9,
-        "away": 23.3
+        "home": 53.6,
+        "draw": 21.0,
+        "away": 25.4
       }
     },
     {
@@ -1811,15 +1864,15 @@
       }
     },
     {
-      "date": "2027-01-15T19:00:00Z",
-      "home_team": "SC Heerenveen",
-      "away_team": "Sparta Rotterdam",
-      "competition": "Eredivisie",
-      "competition_code": "DED",
+      "date": "2027-01-12T19:30:00Z",
+      "home_team": "FC Augsburg",
+      "away_team": "Borussia Mönchengladbach",
+      "competition": "Bundesliga",
+      "competition_code": "BL1",
       "probabilities": {
-        "home": 71.7,
-        "draw": 14.7,
-        "away": 13.6
+        "home": 55.4,
+        "draw": 18.9,
+        "away": 25.8
       }
     },
     {
@@ -1841,9 +1894,9 @@
       "competition": "Eredivisie",
       "competition_code": "DED",
       "probabilities": {
-        "home": 23.9,
-        "draw": 22.3,
-        "away": 53.7
+        "home": 27.0,
+        "draw": 23.9,
+        "away": 49.1
       }
     },
     {
@@ -1856,6 +1909,30 @@
         "home": 8.0,
         "draw": 16.2,
         "away": 75.8
+      }
+    },
+    {
+      "date": "2027-01-16T17:45:00Z",
+      "home_team": "SBV Excelsior",
+      "away_team": "Feyenoord Rotterdam",
+      "competition": "Eredivisie",
+      "competition_code": "DED",
+      "probabilities": {
+        "home": 38.5,
+        "draw": 19.4,
+        "away": 42.1
+      }
+    },
+    {
+      "date": "2027-01-16T19:00:00Z",
+      "home_team": "SC Heerenveen",
+      "away_team": "Sparta Rotterdam",
+      "competition": "Eredivisie",
+      "competition_code": "DED",
+      "probabilities": {
+        "home": 71.7,
+        "draw": 14.7,
+        "away": 13.6
       }
     },
     {
