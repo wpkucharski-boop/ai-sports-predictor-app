@@ -1,7 +1,7 @@
 {
   "sport": "football",
   "competition": "Multiple Leagues",
-  "updated_at": "2026-12-24T14:56:11.617554+00:00",
+  "updated_at": "2026-12-25T14:52:33.908908+00:00",
   "model": "Poisson - ostatnie 5 meczow",
   "leagues": {
     "PL": "Premier League",
@@ -31,10 +31,10 @@
       },
       "odds": {
         "bookmaker": "Winamax (DE)",
-        "updated_at": "2026-12-24T14:52:57Z",
-        "home": 2.1,
-        "draw": 3.45,
-        "away": 3.15
+        "updated_at": "2026-12-25T14:48:59Z",
+        "home": 2.05,
+        "draw": 3.65,
+        "away": 3.1
       }
     },
     {
@@ -74,9 +74,9 @@
       },
       "odds": {
         "bookmaker": "Winamax (FR)",
-        "updated_at": "2026-12-24T14:52:08Z",
+        "updated_at": "2026-12-25T14:49:08Z",
         "home": 1.82,
-        "draw": 3.4,
+        "draw": 3.45,
         "away": 4.1
       }
     },
@@ -93,9 +93,9 @@
       },
       "odds": {
         "bookmaker": "Betclic (FR)",
-        "updated_at": "2026-12-24T14:51:46Z",
-        "home": 3.78,
-        "draw": 3.53,
+        "updated_at": "2026-12-25T14:44:26Z",
+        "home": 3.95,
+        "draw": 3.65,
         "away": 1.81
       }
     },
@@ -112,10 +112,10 @@
       },
       "odds": {
         "bookmaker": "Marathon Bet",
-        "updated_at": "2026-12-24T14:52:42Z",
-        "home": 2.23,
-        "draw": 3.56,
-        "away": 3.18
+        "updated_at": "2026-12-25T14:48:48Z",
+        "home": 2.25,
+        "draw": 3.62,
+        "away": 3.22
       }
     },
     {
@@ -131,7 +131,7 @@
       },
       "odds": {
         "bookmaker": "Winamax (DE)",
-        "updated_at": "2026-12-24T14:52:57Z",
+        "updated_at": "2026-12-25T14:48:59Z",
         "home": 4.2,
         "draw": 4.3,
         "away": 1.64
@@ -270,10 +270,10 @@
       },
       "odds": {
         "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-24T14:52:56Z",
-        "home": 6.1,
-        "draw": 4.61,
-        "away": 1.53
+        "updated_at": "2026-12-25T14:49:21Z",
+        "home": 6.12,
+        "draw": 4.67,
+        "away": 1.52
       }
     },
     {
@@ -289,9 +289,9 @@
       },
       "odds": {
         "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-24T14:52:56Z",
-        "home": 3.83,
-        "draw": 4.12,
+        "updated_at": "2026-12-25T14:49:21Z",
+        "home": 3.84,
+        "draw": 4.11,
         "away": 1.89
       }
     },
@@ -308,9 +308,9 @@
       },
       "odds": {
         "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-24T14:52:56Z",
-        "home": 4.73,
-        "draw": 4.44,
+        "updated_at": "2026-12-25T14:49:21Z",
+        "home": 4.74,
+        "draw": 4.4,
         "away": 1.68
       }
     },
@@ -339,10 +339,10 @@
       },
       "odds": {
         "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-24T14:52:56Z",
-        "home": 2.08,
-        "draw": 3.75,
-        "away": 3.53
+        "updated_at": "2026-12-25T14:49:21Z",
+        "home": 2.07,
+        "draw": 3.78,
+        "away": 3.51
       }
     },
     {
@@ -358,10 +358,10 @@
       },
       "odds": {
         "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-24T14:52:56Z",
-        "home": 7.48,
-        "draw": 5.03,
-        "away": 1.42
+        "updated_at": "2026-12-25T14:49:21Z",
+        "home": 7.44,
+        "draw": 4.97,
+        "away": 1.43
       }
     },
     {
@@ -437,8 +437,8 @@
       },
       "odds": {
         "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-24T14:52:56Z",
-        "home": 4.99,
+        "updated_at": "2026-12-25T14:49:21Z",
+        "home": 4.97,
         "draw": 3.7,
         "away": 1.72
       }
@@ -456,7 +456,7 @@
       },
       "odds": {
         "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-24T14:52:56Z",
+        "updated_at": "2026-12-25T14:49:21Z",
         "home": 2.57,
         "draw": 3.48,
         "away": 2.71
@@ -559,7 +559,7 @@
       },
       "odds": {
         "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-24T14:52:56Z",
+        "updated_at": "2026-12-25T14:49:21Z",
         "home": 4.62,
         "draw": 4.15,
         "away": 1.68
@@ -590,7 +590,7 @@
       },
       "odds": {
         "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-24T14:52:56Z",
+        "updated_at": "2026-12-25T14:49:21Z",
         "home": 5.57,
         "draw": 4.2,
         "away": 1.57
@@ -609,7 +609,7 @@
       },
       "odds": {
         "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-24T14:52:56Z",
+        "updated_at": "2026-12-25T14:49:21Z",
         "home": 3.83,
         "draw": 4.09,
         "away": 1.83
@@ -628,10 +628,10 @@
       },
       "odds": {
         "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-24T14:52:56Z",
-        "home": 2.14,
+        "updated_at": "2026-12-25T14:49:21Z",
+        "home": 2.15,
         "draw": 3.61,
-        "away": 3.31
+        "away": 3.28
       }
     },
     {
@@ -647,9 +647,9 @@
       },
       "odds": {
         "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-24T14:52:56Z",
-        "home": 1.61,
-        "draw": 4.2,
+        "updated_at": "2026-12-25T14:49:21Z",
+        "home": 1.62,
+        "draw": 4.19,
         "away": 5.13
       }
     },
@@ -666,7 +666,7 @@
       },
       "odds": {
         "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-24T14:52:56Z",
+        "updated_at": "2026-12-25T14:49:21Z",
         "home": 3.67,
         "draw": 3.83,
         "away": 1.94
@@ -685,7 +685,7 @@
       },
       "odds": {
         "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-24T14:52:56Z",
+        "updated_at": "2026-12-25T14:49:21Z",
         "home": 2.69,
         "draw": 3.9,
         "away": 2.39
@@ -704,10 +704,10 @@
       },
       "odds": {
         "bookmaker": "Pinnacle",
-        "updated_at": "2026-12-24T14:52:56Z",
-        "home": 4.29,
-        "draw": 4.28,
-        "away": 1.71
+        "updated_at": "2026-12-25T14:49:21Z",
+        "home": 4.51,
+        "draw": 4.36,
+        "away": 1.67
       }
     },
     {
@@ -924,6 +924,13 @@
         "home": 29.6,
         "draw": 21.0,
         "away": 49.4
+      },
+      "odds": {
+        "bookmaker": "1xBet",
+        "updated_at": "2026-12-25T14:48:44Z",
+        "home": 2.02,
+        "draw": 3.9,
+        "away": 3.8
       }
     },
     {
@@ -972,6 +979,13 @@
         "home": 79.1,
         "draw": 15.6,
         "away": 5.4
+      },
+      "odds": {
+        "bookmaker": "1xBet",
+        "updated_at": "2026-12-25T14:48:44Z",
+        "home": 1.12,
+        "draw": 11.7,
+        "away": 28.0
       }
     },
     {
@@ -1044,6 +1058,13 @@
         "home": 22.7,
         "draw": 19.7,
         "away": 57.7
+      },
+      "odds": {
+        "bookmaker": "1xBet",
+        "updated_at": "2026-12-25T14:48:44Z",
+        "home": 2.61,
+        "draw": 3.67,
+        "away": 2.77
       }
     },
     {
@@ -1272,6 +1293,13 @@
         "home": 39.9,
         "draw": 30.6,
         "away": 29.5
+      },
+      "odds": {
+        "bookmaker": "Unibet (SE)",
+        "updated_at": "2026-12-25T14:49:15Z",
+        "home": 2.38,
+        "draw": 3.25,
+        "away": 3.3
       }
     },
     {
@@ -1296,6 +1324,13 @@
         "home": 21.4,
         "draw": 19.0,
         "away": 59.6
+      },
+      "odds": {
+        "bookmaker": "Pinnacle",
+        "updated_at": "2026-12-25T14:49:14Z",
+        "home": 1.85,
+        "draw": 4.76,
+        "away": 3.33
       }
     },
     {
@@ -1308,6 +1343,13 @@
         "home": 40.6,
         "draw": 23.0,
         "away": 36.4
+      },
+      "odds": {
+        "bookmaker": "Pinnacle",
+        "updated_at": "2026-12-25T14:49:15Z",
+        "home": 3.1,
+        "draw": 3.52,
+        "away": 2.27
       }
     },
     {
@@ -1320,6 +1362,13 @@
         "home": 47.2,
         "draw": 22.2,
         "away": 30.6
+      },
+      "odds": {
+        "bookmaker": "Pinnacle",
+        "updated_at": "2026-12-25T14:49:15Z",
+        "home": 1.57,
+        "draw": 4.59,
+        "away": 5.01
       }
     },
     {
@@ -1560,6 +1609,13 @@
         "home": 71.2,
         "draw": 15.8,
         "away": 13.0
+      },
+      "odds": {
+        "bookmaker": "Unibet (SE)",
+        "updated_at": "2026-12-25T14:49:15Z",
+        "home": 1.68,
+        "draw": 3.95,
+        "away": 5.4
       }
     },
     {
@@ -1632,6 +1688,13 @@
         "home": 7.4,
         "draw": 12.5,
         "away": 80.1
+      },
+      "odds": {
+        "bookmaker": "Unibet (SE)",
+        "updated_at": "2026-12-25T14:49:15Z",
+        "home": 9.5,
+        "draw": 6.25,
+        "away": 1.3
       }
     },
     {
@@ -1680,6 +1743,13 @@
         "home": 47.4,
         "draw": 20.9,
         "away": 31.7
+      },
+      "odds": {
+        "bookmaker": "Pinnacle",
+        "updated_at": "2026-12-25T14:49:15Z",
+        "home": 1.72,
+        "draw": 4.9,
+        "away": 3.76
       }
     },
     {
@@ -1704,6 +1774,13 @@
         "home": 61.5,
         "draw": 18.3,
         "away": 20.2
+      },
+      "odds": {
+        "bookmaker": "Winamax (FR)",
+        "updated_at": "2026-12-25T14:48:40Z",
+        "home": 1.58,
+        "draw": 3.9,
+        "away": 3.3
       }
     },
     {
@@ -1716,6 +1793,13 @@
         "home": 49.2,
         "draw": 23.1,
         "away": 27.7
+      },
+      "odds": {
+        "bookmaker": "Winamax (FR)",
+        "updated_at": "2026-12-25T14:48:40Z",
+        "home": 2.85,
+        "draw": 3.6,
+        "away": 1.78
       }
     },
     {
@@ -1740,6 +1824,13 @@
         "home": 60.8,
         "draw": 21.9,
         "away": 17.3
+      },
+      "odds": {
+        "bookmaker": "Winamax (FR)",
+        "updated_at": "2026-12-25T14:48:40Z",
+        "home": 1.37,
+        "draw": 4.1,
+        "away": 5.3
       }
     },
     {
@@ -2100,13 +2191,6 @@
         "home": 42.0,
         "draw": 25.1,
         "away": 32.9
-      },
-      "odds": {
-        "bookmaker": "1xBet",
-        "updated_at": "2026-12-24T14:52:01Z",
-        "home": 2.06,
-        "draw": 3.87,
-        "away": 3.7
       }
     },
     {
